@@ -5,7 +5,7 @@ This project presents an interactive CSAT (Customer Satisfaction Score) dashboar
 
 ## Dashboard Preview
 
-![CSAT Dashboard](Nile-Mobile-CSAT-Dashboard.png.png)
+![CSAT Dashboard]()
 
 ## Dashboard Highlights
 - Overall CSAT
